@@ -1,54 +1,60 @@
-# Marktime
+# FitSlot
 
-**PAP 2027 – TGPSI, Escola Secundária de Vergílio Ferreira**  
-Aluno: Cristiano Francisco Nascimento da Paixão · Turma 12.º 13.ª · N.º 04  
+**PAP 2027 – TGPSI, Escola Secundária de Vergílio Ferreira**
+Aluno: Cristiano Francisco Nascimento da Paixão · Turma 12.º 13.ª · N.º 04
 Professor orientador: Jorge Silva
 
 ## Descrição
 
-O Marktime é uma aplicação web de marcações online para pequenos negócios locais, como cabeleireiros, barbearias e outros serviços de atendimento ao público. O cliente cria uma conta, escolhe um serviço, um funcionário e um horário livre, e confirma a marcação. O sistema verifica a disponibilidade para evitar duas marcações à mesma hora. O negócio consulta a agenda diária e semanal, gere serviços, funcionários e horários, acompanha o histórico de clientes e consulta estatísticas. Numa fase posterior, o projeto prevê confirmações e lembretes por WhatsApp.
+O **FitSlot** é uma aplicação web de marcações online destinada a um ginásio, contemplando tanto sessões individuais com treinadores pessoais como aulas coletivas com limite de vagas. O cliente cria uma conta, pode marcar uma sessão individual escolhendo o treinador, o serviço e um horário livre, ou inscrever‑se numa aula coletiva caso ainda existam vagas. O sistema executa duas verificações essenciais: impede que dois clientes marquem com o mesmo treinador para a mesma hora e bloqueia novas inscrições quando uma aula coletiva atinge o limite de participantes. O dono do ginásio consulta a agenda diária e semanal, gere aulas, treinadores e horários, acompanha o histórico de clientes e consulta estatísticas. Inicialmente foi considerada a integração com o WhatsApp, mas dada a sua complexidade técnica e burocrática, foi definida como uma melhoria futura.
 
 ## Objetivos
 
-- Substituir as marcações por telefone e os registos em papel por um sistema organizado.
-- Permitir reservas online com verificação de horários disponíveis.
-- Ajudar o negócio a gerir a agenda, os serviços, os funcionários e os horários.
-- Consultar o histórico de marcações e estatísticas de utilização.
+- Substituir as marcações feitas por telefone e os registos em caderno por um sistema organizado e automático.
+- Permitir reservas online com verificação de horários para sessões individuais e controlo de vagas para aulas coletivas.
+- Ajudar o ginásio a gerir a agenda, as aulas, os treinadores e os horários de funcionamento.
+- Consultar o histórico de marcações e estatísticas de utilização da aplicação.
 
 ## Funcionalidades
 
 ### Núcleo mínimo
 
-- [ ] Registo e início de sessão com palavras-passe encriptadas.
-- [ ] Gestão de serviços: criar, editar e apagar.
-- [ ] Marcação com verificação de horários livres, sem duplicar marcações.
-- [ ] Agenda diária e semanal do negócio.
-- [ ] Cancelar ou alterar uma marcação.
-- [ ] Painel de estatísticas.
+- Registo e início de sessão com palavras‑passe encriptadas.
+- Gestão de aulas: criar, editar e apagar.
+- Marcação de sessões individuais com verificação de horários livres, evitando sobreposições para o mesmo treinador.
+- Inscrição em aulas coletivas, respeitando o limite de vagas definido.
+- Agenda diária e semanal do ginásio.
+- Cancelar ou alterar uma marcação.
+- Painel de estatísticas.
 
 ### Extras, se houver tempo
 
-- [ ] Confirmações e lembretes por WhatsApp.
-- [ ] Pesquisa de clientes e exportação de relatórios.
+- Confirmações e lembretes por email.
+- Pesquisa de clientes e exportação de relatórios.
+- Integração com WhatsApp (melhoria futura).
 
 ## Tecnologias
 
+Tabela
+
 | Camada | Tecnologia |
 | --- | --- |
-| Interface | HTML, CSS e JavaScript |
+| Interface | HTML, CSS, Bootstrap e JavaScript |
 | Servidor | PHP |
 | Base de dados | MySQL |
-| Outras | WhatsApp, numa fase posterior |
+| Ambiente de desenvolvimento | XAMPP, VS Code, GitHub |
 
 ## Base de dados
 
 - `utilizadores`
-- `servicos`
-- `funcionarios`
+- `treinadores`
+- `aulas`
 - `marcacoes`
 - `horarios`
 
 ## Planeamento
+
+Tabela
 
 | Fase | Período | Estado |
 | --- | --- | --- |
@@ -60,3 +66,4 @@ O Marktime é uma aplicação web de marcações online para pequenos negócios 
 ## Registo de progresso
 
 - 30/10/2026 – Preparação do README inicial do projeto.
+- 15/12/2026 – Definição final do tema: sistema de marcações para ginásio com sessões individuais e aulas coletivas.
